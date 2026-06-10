@@ -1,0 +1,19 @@
+C:/Users/nasty/Documents/opam/illia/lab10/bin/Debug/lab10.exe.config
+C:/Users/nasty/Documents/opam/illia/lab10/bin/Debug/lab10.exe
+C:/Users/nasty/Documents/opam/illia/lab10/bin/Debug/lab10.pdb
+C:/Users/nasty/Documents/opam/illia/lab10/obj/Debug/lab10.csproj.AssemblyReference.cache
+C:/Users/nasty/Documents/opam/illia/lab10/obj/Debug/lab10.Properties.Resources.resources
+C:/Users/nasty/Documents/opam/illia/lab10/obj/Debug/lab10.csproj.GenerateResource.cache
+C:/Users/nasty/Documents/opam/illia/lab10/obj/Debug/lab10.csproj.CoreCompileInputs.cache
+C:/Users/nasty/Documents/opam/illia/lab10/obj/Debug/lab10.exe
+C:/Users/nasty/Documents/opam/illia/lab10/obj/Debug/lab10.pdb
+/Users/illiapaidych/Downloads/Telegram Desktop/illia 2/lab10/bin/Debug/lab10.exe.config
+/Users/illiapaidych/Downloads/Telegram Desktop/illia 2/lab10/bin/Debug/lab10.exe
+/Users/illiapaidych/Downloads/Telegram Desktop/illia 2/lab10/bin/Debug/lab10.pdb
+/Users/illiapaidych/Downloads/Telegram Desktop/illia 2/lab10/obj/Debug/lab10.csprojAssemblyReference.cache
+/Users/illiapaidych/Downloads/Telegram Desktop/illia 2/lab10/obj/Debug/lab10.Form1.resources
+/Users/illiapaidych/Downloads/Telegram Desktop/illia 2/lab10/obj/Debug/lab10.Properties.Resources.resources
+/Users/illiapaidych/Downloads/Telegram Desktop/illia 2/lab10/obj/Debug/lab10.csproj.GenerateResource.cache
+/Users/illiapaidych/Downloads/Telegram Desktop/illia 2/lab10/obj/Debug/lab10.csproj.CoreCompileInputs.cache
+/Users/illiapaidych/Downloads/Telegram Desktop/illia 2/lab10/obj/Debug/lab10.exe
+/Users/illiapaidych/Downloads/Telegram Desktop/illia 2/lab10/obj/Debug/lab10.pdb
